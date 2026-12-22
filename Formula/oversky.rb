@@ -15,12 +15,12 @@
 # bytes, and this formula's checksums come from those entries.
 #
 # Placeholders (all single-quoted so shell interpolation can't clash):
-#   0.8.272                — numeric version, no leading "v" (e.g. 0.2.3)
-#   https://updates.skrr.ai/daemon/releases/0.8.272/oversky-darwin-arm64       — CloudFront feed URL for oversky-darwin-arm64
-#   d095fbaa6dc03481c801d8f1ce65b29449e50bcfdb98087dc1cc1291e2c5275c       — sha256 of that asset
-#   https://updates.skrr.ai/daemon/releases/0.8.272/oversky-darwin-x64, cfc961fa478cc81afb890b81d4261c7f6b2000eff52f97a2b7acd28adeb245e0
-#   https://updates.skrr.ai/daemon/releases/0.8.272/oversky-linux-x64,  683fdb1114d87a94e9f1e1e476b773413064ef52bc6ac0aee682d05dbe190b6b
-#   https://updates.skrr.ai/daemon/releases/0.8.272/oversky-linux-arm64, 3f36b6bf0447a2a5d1c6b65cf1b05f8ee9cdd43e466a2234afb4675e8d9b3b02
+#   0.8.273                — numeric version, no leading "v" (e.g. 0.2.3)
+#   https://updates.skrr.ai/daemon/releases/0.8.273/oversky-darwin-arm64       — CloudFront feed URL for oversky-darwin-arm64
+#   6c7979504a62f67dfa1c1394f9e1693f601d2375d1934b5065ba3be6ec94fd1a       — sha256 of that asset
+#   https://updates.skrr.ai/daemon/releases/0.8.273/oversky-darwin-x64, 2b271247d32eeea0f756039198596ea9220aa27c54a32a3e357cfe2370c97cf1
+#   https://updates.skrr.ai/daemon/releases/0.8.273/oversky-linux-x64,  ad022ec8ec0b17b2d876c3d3c82119b8b365b44885324bf9be56e30544eac988
+#   https://updates.skrr.ai/daemon/releases/0.8.273/oversky-linux-arm64, e7e1667ed93fe37985f5c4bb048c564a941e7b25e124789455ca3783fd32afb3
 #
 # Install path for users (once the tap exists):
 #   brew tap dush1023/oversky
@@ -38,27 +38,27 @@ class Oversky < Formula
   desc "Local AI agent executor for OverSky"
   homepage "https://github.com/skrr-ai/OverSky"
   license "UNLICENSED"
-  version "0.8.272"
+  version "0.8.273"
 
   on_macos do
     on_arm do
-      url "https://updates.skrr.ai/daemon/releases/0.8.272/oversky-darwin-arm64"
-      sha256 "d095fbaa6dc03481c801d8f1ce65b29449e50bcfdb98087dc1cc1291e2c5275c"
+      url "https://updates.skrr.ai/daemon/releases/0.8.273/oversky-darwin-arm64"
+      sha256 "6c7979504a62f67dfa1c1394f9e1693f601d2375d1934b5065ba3be6ec94fd1a"
     end
     on_intel do
-      url "https://updates.skrr.ai/daemon/releases/0.8.272/oversky-darwin-x64"
-      sha256 "cfc961fa478cc81afb890b81d4261c7f6b2000eff52f97a2b7acd28adeb245e0"
+      url "https://updates.skrr.ai/daemon/releases/0.8.273/oversky-darwin-x64"
+      sha256 "2b271247d32eeea0f756039198596ea9220aa27c54a32a3e357cfe2370c97cf1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://updates.skrr.ai/daemon/releases/0.8.272/oversky-linux-arm64"
-      sha256 "3f36b6bf0447a2a5d1c6b65cf1b05f8ee9cdd43e466a2234afb4675e8d9b3b02"
+      url "https://updates.skrr.ai/daemon/releases/0.8.273/oversky-linux-arm64"
+      sha256 "e7e1667ed93fe37985f5c4bb048c564a941e7b25e124789455ca3783fd32afb3"
     end
     on_intel do
-      url "https://updates.skrr.ai/daemon/releases/0.8.272/oversky-linux-x64"
-      sha256 "683fdb1114d87a94e9f1e1e476b773413064ef52bc6ac0aee682d05dbe190b6b"
+      url "https://updates.skrr.ai/daemon/releases/0.8.273/oversky-linux-x64"
+      sha256 "ad022ec8ec0b17b2d876c3d3c82119b8b365b44885324bf9be56e30544eac988"
     end
   end
 
